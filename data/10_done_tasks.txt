@@ -1,0 +1,94 @@
+=== 10 DONE TASKS FROM ASANA ===
+
+TASK 1: Help Request: anna920 (anna920)
+Question: @help I'm working on ticket 1040 (but on its 2nd branch 1041). This to make the View Event button conditional. I created an organization with no events to test along with any pre-existing organizations that don't have events. The changes added worked but there is a negative 'side effect'. Meaning, selecting the Event link landed me on the General Info page. This part was fine. However, I'm not able to add an event to my organization. This is after filling in all required fields then checking the Terms of Services Agreement box. The Submit button remained unselectable. Suggestions are welcomed.
+
+Answers:
+1. It looks like Abu offered to help Anna, but she was busy and wasn't able to join Abu. I offered to help her
+2. 
+3. Seeking a response from Anna so address the open ticket
+
+---
+
+TASK 2: Help Request: atomic_tubetop (Margo B)
+Question: @Help I am walking through the orientation survey and there is a question about meetings with Coach Katrina and Coach Nando but I don't see any info about this in the Google Calendar, any info would be greatly appreciated.
+
+Answers:
+1. This appears to have been answered in Discord already by Katrina herself.
+
+---
+
+TASK 3: Help Request: eddynelson (Eddy Nelson)
+Question: @Help I'm in Mod 2 - week 5 - day 4/5 Queues and Stacks Problem 4: def count_longest(q): I would like help finding my template for solving this. Thanks in advance
+
+Answers:
+1. sent student a message that I am researching this, Sent Katrina a message for advise
+2. James Merrill - make sure that the responses to the students are in the same channel where the student posted their question, and attached to their original request by replying to them and mentioning their name. I am going to move this into new requests so that the next peer mentor can… See more
+3. I left Eddy a message that I will be in the get unstuck channel until 12 noon.
+4. 
+
+---
+
+TASK 4: Help Request: jaguil01
+Question: @help I can't access the 1-7 Basics
+
+Answers:
+1. Tagged Katrina for assistance to see if it is a permission issue. Reached out to student for further clarification of issue.
+2. access issues like this are good to be moved to "escalated" so that an admin can help investigate any issues. I will move this over there now and take care of this students concern. as far as what the peer mentor should do in this case - let the student know (by replying to their original message… See more
+3. student has access to the 7 basics in their courses - they just need to be guided to them. I am going to let the student know and close this ticket. It may be that the student is actually referring to the 1-7-basics discord channel which is archived...and clearly stated that it is archived in the… See more
+
+---
+
+TASK 5: Help Request: brandon1233222 (BrandonB)
+Question: @Help [Image attachment]
+
+Answers:
+1. 
+2. I noticed that Suzanne also offered some advice: It looks like BrandonB hasn't said anything since Aug 17, when he originally asked for help.
+3. Closing ticket student hasn't responded in two weeks +
+
+---
+
+TASK 6: Help Request: eddynelson (Eddy Nelson) - 4 Pillars
+Question: 4 Pillars of Problem Solving. @Help
+
+Answers:
+1. Per user request, this ticket is being closed.
+
+---
+
+TASK 7: Help Request: chris_60191 (Chris)
+Question: @Help - trying to figure out what this error message means and how to fix it with the code for problem 1 loops and sequences in mod 2 days 4& 5
+
+Answers:
+1. 
+2. I am confident based on the code she provided that she wasn't calling the functions, and that's why she isn't getting any return. She hasn't been logging in much so it's been hard to communicate with her and work on it more. Closing ticket, Rodrigo informed her of its closure.
+
+---
+
+TASK 8: Help Request: parttimecoder_18287 (Mauricio-part-time-coder)
+Question: @Help I pass all tests for a problem when I submit the code but it keeps giving me the red pop-up "We couldnt process your submission.Please submit your code gain!" After submitting again 10 times it keeps giving the same pop-up so it doesnt give me the points earned.
+
+Answers:
+1. Notifying user that we are closing ticket as it's now in HackerRank's responsibility to get the issue resolved. Let him know to reopen the ticket if he needs more help with the issue.
+
+---
+
+TASK 9: Help Request: chris_60191 (Chris) - HackerRank
+Question: @Help = need help with hacker rank for beginning of mod2 = I am not doing something right!!! I can wait till python party or if someone has some time to walk me through that would be great too!!!!
+
+Answers:
+1. Since Monday, Aug 25, Chris posted that she was able to solve the problem. But she said that she lost it. I think I will close this ticket and tell Chris that if she needs help again with that specific HackerRank… See more
+2. I told Chris since she was able to solve the HackerRank problem I would close this ticket. I told her she can ask for help again if she needs further help.
+
+---
+
+TASK 10: Help Request: sunshine2760 (SunShine)
+Question: @help not working
+
+Answers:
+1. Katrina was able to give SunShine access to the repo.
+
+---
+
+=== END OF 10 DONE TASKS ===

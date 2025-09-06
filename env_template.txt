@@ -1,0 +1,9 @@
+# Copy this to .env and fill in your values
+
+# Asana API Configuration
+# Get your Personal Access Token from: https://app.asana.com/0/my-apps
+ASANA_PAT=your_asana_personal_access_token_here
+
+# Project Configuration
+# Use get_project_id.py to find your project ID
+PROJECT_ID=1206601659692567
